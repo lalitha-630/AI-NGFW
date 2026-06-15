@@ -1,0 +1,50 @@
+# Virtual Environment
+venv/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+logs/*.log
+*.log
+
+# Trained Models
+models/*.pkl
+models/*.joblib
+
+# Dataset Files
+data/raw/*.csv
+data/processed/*.csv
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Pytest
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build Files
+build/
+dist/
+*.egg-info/
+
+# Streamlit Cache
+.streamlit/secrets.toml
+
+# Temporary Files
+*.tmp
+*.bak
